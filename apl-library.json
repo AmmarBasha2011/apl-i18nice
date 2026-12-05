@@ -1,0 +1,20 @@
+{
+  "name": "i18nice",
+  "package": "i18nice",
+  "version": "1.0.0",
+  "title": "مكتبة i18nice — مكتبة i18n للغة APL للغة APL",
+  "description": "مكتبة i18n للغة APL. كلمات عربية للغة APL تلف حزمة i18n.",
+  "entry": "i18nice_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "i18nice"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "i18nice"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-i18nice"
+}
