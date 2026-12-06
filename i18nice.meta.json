@@ -1,0 +1,87 @@
+{
+ "lib": "i18nice",
+ "top": "i18n",
+ "roots": [
+  "i18n"
+ ],
+ "title": "مكتبة i18nice — مكتبة i18n للغة APL للغة APL",
+ "funcs": 39,
+ "consts": 0,
+ "mods": [
+  "i18n",
+  "i18n.config",
+  "i18n.loaders.json_loader",
+  "i18n.loaders.loader",
+  "i18n.loaders.python_loader",
+  "i18n.loaders.yaml_loader",
+  "i18n.resource_loader",
+  "i18n.translations",
+  "i18n.translator"
+ ],
+ "dropped_syntax": [],
+ "dropped_unresolved": [],
+ "names_preserved": 33,
+ "names_added": 6,
+ "names_published_name_taken": [],
+ "func_items": {
+  "تعريب_إعداد_جلب": "i18n.config.get",
+  "تعريب_إعداد_ضبط": "i18n.config.set",
+  "تعريب_ترانسلاتور_بلوراليز": "i18n.translator.pluralize",
+  "تعريب_ترانسلاتور_ت": "i18n.translator.t",
+  "تعريب_ترانسلاتور_ترانسلات": "i18n.translator.translate",
+  "تعريب_ترانسلاتور_ترجمة_فورماتير": "i18n.translator.TranslationFormatter",
+  "تعريب_ترانسلاتور_ترجمة_فورماتير_فورمات": "i18n.translator.TranslationFormatter.format",
+  "تعريب_ترانسلاتيونس_أضف": "i18n.translations.add",
+  "تعريب_ترانسلاتيونس_جلب": "i18n.translations.get",
+  "تعريب_ترانسلاتيونس_يملك": "i18n.translations.has",
+  "تعريب_ريساورك_لودير_جلب_ناميسباك_فروم_فيليباث": "i18n.resource_loader.get_namespace_from_filepath",
+  "تعريب_ريساورك_لودير_حمّل_إعداد": "i18n.resource_loader.load_config",
+  "تعريب_ريساورك_لودير_حمّل_ترجمة_ديك": "i18n.resource_loader.load_translation_dic",
+  "تعريب_ريساورك_لودير_حمّل_ترجمة_ملف": "i18n.resource_loader.load_translation_file",
+  "تعريب_ريساورك_لودير_حمّل_ديريكتوري": "i18n.resource_loader.load_directory",
+  "تعريب_ريساورك_لودير_حمّل_ريساورك": "i18n.resource_loader.load_resource",
+  "تعريب_ريساورك_لودير_ريجيستير_لودير": "i18n.resource_loader.register_loader",
+  "تعريب_ريساورك_لودير_ريكورسيف_سيرتش_دير": "i18n.resource_loader.recursive_search_dir",
+  "تعريب_ريساورك_لودير_سيرتش_ترجمة": "i18n.resource_loader.search_translation",
+  "تعريب_ريساورك_لودير_ينيت_بيثون_لودير": "i18n.resource_loader.init_python_loader",
+  "تعريب_ريساورك_لودير_ينيت_جسون_لودير": "i18n.resource_loader.init_json_loader",
+  "تعريب_ريساورك_لودير_ينيت_لوديرس": "i18n.resource_loader.init_loaders",
+  "تعريب_ريساورك_لودير_ينيت_يامل_لودير": "i18n.resource_loader.init_yaml_loader",
+  "تعريب_لوديرس_بيثون_لودير_بيثون_لودير": "i18n.loaders.python_loader.PythonLoader",
+  "تعريب_لوديرس_بيثون_لودير_بيثون_لودير_بارس_ملف": "i18n.loaders.python_loader.PythonLoader.parse_file",
+  "تعريب_لوديرس_بيثون_لودير_بيثون_لودير_تشيك_بيانات": "i18n.loaders.python_loader.PythonLoader.check_data",
+  "تعريب_لوديرس_بيثون_لودير_بيثون_لودير_جلب_بيانات": "i18n.loaders.python_loader.PythonLoader.get_data",
+  "تعريب_لوديرس_بيثون_لودير_بيثون_لودير_حمّل_ملف": "i18n.loaders.python_loader.PythonLoader.load_file",
+  "تعريب_لوديرس_جسون_لودير_جسون_لودير": "i18n.loaders.json_loader.JsonLoader",
+  "تعريب_لوديرس_جسون_لودير_جسون_لودير_بارس_ملف": "i18n.loaders.json_loader.JsonLoader.parse_file",
+  "تعريب_لوديرس_لودير_I_18_ن_ملف_حمّل_خطأ": "i18n.loaders.loader.I18nFileLoadError",
+  "تعريب_لوديرس_لودير_لودير": "i18n.loaders.loader.Loader",
+  "تعريب_لوديرس_لودير_لودير_بارس_ملف": "i18n.loaders.loader.Loader.parse_file",
+  "تعريب_لوديرس_لودير_لودير_تشيك_بيانات": "i18n.loaders.loader.Loader.check_data",
+  "تعريب_لوديرس_لودير_لودير_جلب_بيانات": "i18n.loaders.loader.Loader.get_data",
+  "تعريب_لوديرس_لودير_لودير_حمّل_ريساورك": "i18n.loaders.loader.Loader.load_resource",
+  "تعريب_لوديرس_لودير_لودير_حمّل_ملف": "i18n.loaders.loader.Loader.load_file",
+  "تعريب_لوديرس_يامل_لودير_يامل_لودير": "i18n.loaders.yaml_loader.YamlLoader",
+  "تعريب_لوديرس_يامل_لودير_يامل_لودير_بارس_ملف": "i18n.loaders.yaml_loader.YamlLoader.parse_file"
+ },
+ "const_items": {},
+ "environment": {
+  "python": "3.10.12",
+  "packages": {
+   "i18n": {
+    "distributions": {
+     "python-i18n": "0.3.9"
+    },
+    "paths": 39
+   }
+  }
+ },
+ "path_delta_by_root": {
+  "i18n": {
+   "added": 6,
+   "removed": 24
+  }
+ },
+ "words_before": 57,
+ "words_after": 39
+}
